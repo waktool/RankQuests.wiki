@@ -4,19 +4,19 @@ A Pet Simulator 99 macro for Windows.
 ## Functionality
 This macro automates the completion of various quests, covering tasks such as resource collection, potion usage, item usage, breaking various objects, and making and hatching pets.
 
-## 🛠️ Installation
+# 🛠️ Installation
 
-### AutoHotKey
-1. Get AutoHotKey 2.0 from https://www.autohotkey.com/ and install it.
+## AutoHotKey
+Download AutoHotKey 2.0 from https://www.autohotkey.com/ and install it.
 
-### Macro
+## Macro
 1. Download the macro's zip file.
 2. Unzip the downloaded file.
 3. Remove the zip file after extraction.
 
-## 🖥️ System Requirements
+# 🖥️ System, Client, & Game Requirements
 
-### 1. Computer Configuration
+## Computer
 | Setting | Requirement | How To Change |
 | --- | --- | --- |
 | Display Resolution | 1920x1080 | <kbd>Windows</kbd>+<kbd>I</kbd> > `Home` > `Display` |
@@ -24,7 +24,7 @@ This macro automates the completion of various quests, covering tasks such as re
 | Keyboard | QWERTY | <kbd>Windows</kbd>+<kbd>I</kbd> > `Time & language` > `Language & region` |
 | Language | English | <kbd>Windows</kbd>+<kbd>I</kbd> > `Time & language` > `Language & region` |
 
-### 2. Roblox Configuration
+## Roblox
 | Setting | Requirement | How To Change |
 | --- | --- | --- |
 | Camera Mode | Classic | <kbd>Escape</kbd> > `Settings` |
@@ -32,12 +32,12 @@ This macro automates the completion of various quests, covering tasks such as re
 | Action Mode | Priority | `Settings icon` > `Action Menu` |
 | Vibrations | Off | `Settings icon` > `Action Menu` |
 
-## 🐱 Pet Simulator 99 Requirements
+## Pet Simulator 99
 Ensure all worlds and zones are unlocked.
 
-## 🍎 Item Requirements
+# 🍎 Item Requirements
 
-### 1. Items Required
+## Items Required
 The following items are essential for the macro to rank up your character.
 | Item | Quest |
 | --- | --- |
@@ -66,7 +66,7 @@ The following items are essential for the macro to rank up your character.
 > [!TIP]
 > If you have pets in your inventory that are stronger than the pets hatched from the best egg, put them in a box.
 
-### 2. Items Recommended
+## Items Recommended
 The following items are recommended for the macro to rank up your character more efficiently.
 | Item | Quest |
 | --- | --- |
@@ -77,15 +77,15 @@ The following items are recommended for the macro to rank up your character more
 | Fruity Enchant | Use Fruits |
 | VIP Gamepass | Break Diamond Breakables |
 
-## ▶️ Running the Macro
+# ▶️ Running the Macro
 
-### Loading the Macro
+## Loading the Macro
 1. Navigate to the folder where you extracted the zip file.
 2. Double-click the `Rank Quest.ahk` file. This will initiate the macro and display the user interface.
 
-## 🕹️ Using the Macro
+# 🕹️ Using the Macro
 
-### 1. First-time Use
+## First-time Use
 1. Load Pet Simulator 99.
 2. Run the macro (this will alter your fonts, which will only take effect after restarting Roblox).
 3. Close the macro (<kbd>F5</kbd> by default).
@@ -96,7 +96,7 @@ The following items are recommended for the macro to rank up your character more
 > [!NOTE]  
 > This macro changes your Roblox font to Times New Roman to improve OCR results. The new font will remain in your Roblox client until you click the `Default Font` button and restart Roblox.
 
-### 2. Regular Use
+## Regular Use
 1. Load Pet Simulator 99.
 2. Navigate to the last world.
 3. Run the macro.
@@ -104,7 +104,7 @@ The following items are recommended for the macro to rank up your character more
 > [!NOTE]  
 > Do not rotate the camera. It can be zoomed in and out but any rotation will cause any movement to certain areas to fail.
 
-## ⌨️ Hot Keys
+# ⌨️ Hot Keys
 | Key | Function |
 | --- | --- |
 | <kbd>F5</kbd> | Exit the macro. |
@@ -113,7 +113,7 @@ The following items are recommended for the macro to rank up your character more
 > [!NOTE]  
 >  These shortcuts are configurable in the `Settings.ini` file.
 
-## 🗔 User Interface
+# 🗔 User Interface
 | Control | Type | Description |
 | --- | --- | --- |
 | Pause | Button | Pauses the macro |
@@ -122,12 +122,12 @@ The following items are recommended for the macro to rank up your character more
 | Reconnect | Button | Initiates a reconnection |
 | Default Font | Button | Reinstates the default Roblox font (requires changing worlds or restarting Roblox to take effect) |
 
-## ⚙️ User Configuration
+# ⚙️ User Configuration
 
-### 1. Basic Configuration
+## Basic Configuration
 Basic configuration is completed in the `Settings\Settings.ini` file. Any changes made to this file take effect immediately.
 
-### 2. Advanced Configuration
+## Advanced Configuration
 Advanced configuration is completed using the following `ahk` files. The macro must be restarted for any of these changes to take effect.
 | File | Description |
 | --- | --- |
@@ -136,7 +136,7 @@ Advanced configuration is completed using the following `ahk` files. The macro m
 | `Lib\Coords.ahk` | Contains coordinate locations for PS99 controls. |
 | `Lib\Delays.ahk` | Contains delay times between different in-game actions (e.g., after closing the Inventory menu). |
 
-## ⚠️ Known Issues
+# ⚠️ Known Issues
 
 ### Supercomputer!
 > [!IMPORTANT]
