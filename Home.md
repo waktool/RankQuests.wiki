@@ -81,7 +81,7 @@ The following items are recommended for the macro to rank up your character more
 
 ## Loading the Macro
 1. Navigate to the folder where you extracted the zip file.
-2. Double-click the `Rank Quest.ahk` file. This will initiate the macro and display the user interface.
+2. Double-click the `RankQuest.ahk` file. This will initiate the macro and display the user interface.
 
 # 🕹️ Using the Macro
 
@@ -114,6 +114,7 @@ The following items are recommended for the macro to rank up your character more
 >  These shortcuts are configurable in the `Settings.ini` file.
 
 # 🗔 User Interface
+
 | Control | Type | Description |
 | --- | --- | --- |
 | Pause | Button | Pauses the macro |
