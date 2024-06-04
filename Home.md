@@ -4,7 +4,7 @@ A Pet Simulator 99 macro for Windows.
 ## Functionality
 This macro automates the completion of various quests, covering tasks such as resource collection, potion usage, item usage, breaking various objects, and making and hatching pets.
 
-# 🛠️ Installation
+# Installation
 
 ## AutoHotKey
 Download AutoHotKey 2.0 from https://www.autohotkey.com/ and install it.
@@ -14,7 +14,7 @@ Download AutoHotKey 2.0 from https://www.autohotkey.com/ and install it.
 2. Unzip the downloaded file.
 3. Remove the zip file after extraction.
 
-# 🖥️ System, Client, & Game Requirements
+# System Settings
 
 ## Computer
 | Setting | Requirement | How To Change |
@@ -24,6 +24,8 @@ Download AutoHotKey 2.0 from https://www.autohotkey.com/ and install it.
 | Keyboard | QWERTY | <kbd>Windows</kbd>+<kbd>I</kbd> > `Time & language` > `Language & region` |
 | Language | English | <kbd>Windows</kbd>+<kbd>I</kbd> > `Time & language` > `Language & region` |
 
+# Roblox Settings
+
 ## Roblox
 | Setting | Requirement | How To Change |
 | --- | --- | --- |
@@ -32,7 +34,8 @@ Download AutoHotKey 2.0 from https://www.autohotkey.com/ and install it.
 | Action Mode | Priority | `Settings icon` > `Action Menu` |
 | Vibrations | Off | `Settings icon` > `Action Menu` |
 
-## Pet Simulator 99
+# Pet Simulator 99 Requirements
+
 Ensure all worlds and zones are unlocked.
 
 # 🍎 Item Requirements
