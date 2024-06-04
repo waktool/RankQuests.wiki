@@ -14,9 +14,10 @@ Download AutoHotKey 2.0 from https://www.autohotkey.com/ and install it.
 2. Unzip the downloaded file.
 3. Remove the zip file after extraction.
 
-# System Settings
+# Requirements
 
-## Computer
+## Computer Settings
+
 | Setting | Requirement | How To Change |
 | --- | --- | --- |
 | Display Resolution | 1920x1080 | <kbd>Windows</kbd>+<kbd>I</kbd> > `Home` > `Display` |
@@ -24,9 +25,8 @@ Download AutoHotKey 2.0 from https://www.autohotkey.com/ and install it.
 | Keyboard | QWERTY | <kbd>Windows</kbd>+<kbd>I</kbd> > `Time & language` > `Language & region` |
 | Language | English | <kbd>Windows</kbd>+<kbd>I</kbd> > `Time & language` > `Language & region` |
 
-# Roblox Settings
+## Roblox Settings
 
-## Roblox
 | Setting | Requirement | How To Change |
 | --- | --- | --- |
 | Camera Mode | Classic | <kbd>Escape</kbd> > `Settings` |
@@ -34,13 +34,11 @@ Download AutoHotKey 2.0 from https://www.autohotkey.com/ and install it.
 | Action Mode | Priority | `Settings icon` > `Action Menu` |
 | Vibrations | Off | `Settings icon` > `Action Menu` |
 
-# Pet Simulator 99 Requirements
+## Pet Simulator
 
 Ensure all worlds and zones are unlocked.
 
-# 🍎 Item Requirements
-
-## Items Required
+### Items Required
 The following items are essential for the macro to rank up your character.
 | Item | Quest |
 | --- | --- |
@@ -69,7 +67,7 @@ The following items are essential for the macro to rank up your character.
 > [!TIP]
 > If you have pets in your inventory that are stronger than the pets hatched from the best egg, put them in a box.
 
-## Items Recommended
+### Items Recommended
 The following items are recommended for the macro to rank up your character more efficiently.
 | Item | Quest |
 | --- | --- |
