@@ -78,13 +78,11 @@ The following items are recommended for the macro to rank up your character more
 | Fruity Enchant | Use Fruits |
 | VIP Gamepass | Break Diamond Breakables |
 
-# Running the Macro
+# Using the Macro
 
 ## Loading the Macro
 1. Navigate to the folder where you extracted the zip file.
 2. Double-click the `RankQuest.ahk` file. This will initiate the macro and display the user interface.
-
-# Using the Macro
 
 ## First-time Use
 1. Load Pet Simulator 99.
