@@ -78,13 +78,13 @@ The following items are recommended for the macro to rank up your character more
 | Fruity Enchant | Use Fruits |
 | VIP Gamepass | Break Diamond Breakables |
 
-# ▶️ Running the Macro
+# Running the Macro
 
 ## Loading the Macro
 1. Navigate to the folder where you extracted the zip file.
 2. Double-click the `RankQuest.ahk` file. This will initiate the macro and display the user interface.
 
-# 🕹️ Using the Macro
+# Using the Macro
 
 ## First-time Use
 1. Load Pet Simulator 99.
@@ -105,7 +105,7 @@ The following items are recommended for the macro to rank up your character more
 > [!NOTE]  
 > Do not rotate the camera. It can be zoomed in and out but any rotation will cause any movement to certain areas to fail.
 
-# ⌨️ Hot Keys
+# Hot Keys
 | Key | Function |
 | --- | --- |
 | <kbd>F5</kbd> | Exit the macro. |
@@ -114,7 +114,7 @@ The following items are recommended for the macro to rank up your character more
 > [!NOTE]  
 >  These shortcuts are configurable in the `Settings.ini` file.
 
-# 🗔 User Interface
+# User Interface
 
 | Control | Type | Description |
 | --- | --- | --- |
@@ -124,7 +124,7 @@ The following items are recommended for the macro to rank up your character more
 | Reconnect | Button | Initiates a reconnection |
 | Default Font | Button | Reinstates the default Roblox font (requires changing worlds or restarting Roblox to take effect) |
 
-# ⚙️ User Configuration
+# User Configuration
 
 ## Basic Configuration
 Basic configuration is completed in the `Settings\Settings.ini` file. Any changes made to this file take effect immediately.
@@ -138,7 +138,7 @@ Advanced configuration is completed using the following `ahk` files. The macro m
 | `Lib\Coords.ahk` | Contains coordinate locations for PS99 controls. |
 | `Lib\Delays.ahk` | Contains delay times between different in-game actions (e.g., after closing the Inventory menu). |
 
-# ⚠️ Known Issues
+# Known Issues
 
 ### Supercomputer!
 > [!IMPORTANT]
