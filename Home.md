@@ -31,6 +31,11 @@ Download AutoHotKey 2.0 from https://www.autohotkey.com/ and install it.
 | --- | --- | --- |
 | Camera Mode | Classic | <kbd>Escape</kbd> > `Settings` |
 | Movement Mode | Default | <kbd>Escape</kbd> > `Settings` |
+
+## PS99 Settings
+
+| Setting | Requirement | How To Change |
+| --- | --- | --- |
 | Action Mode | Priority | `Settings icon` > `Action Menu` |
 | Vibrations | Off | `Settings icon` > `Action Menu` |
 
